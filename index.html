@@ -1,0 +1,203 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="David Duarte-Briones — Mechanical Engineering portfolio featuring thermal analysis, mechanical design, additive manufacturing, and MATLAB simulation.">
+  <title>David Duarte-Briones | Engineering Portfolio</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="topbar">
+    <a class="brand" href="#top">DD<span>.</span></a>
+    <nav aria-label="Main navigation">
+      <a href="#projects">Projects</a>
+      <a href="#about">About</a>
+      <a href="#skills">Skills</a>
+      <a href="#contact">Contact</a>
+    </nav>
+    <a class="nav-cta" href="#contact">Get in touch <span>↗</span></a>
+  </header>
+
+  <main id="top">
+    <section class="hero section-wrap">
+      <div class="hero-kicker"><span class="dot"></span> MECHANICAL ENGINEERING PORTFOLIO <span class="mono">/ 2024—2026</span></div>
+      <div class="hero-grid">
+        <div class="hero-copy">
+          <p class="eyebrow">DESIGN · ANALYSIS · BUILD</p>
+          <h1>Engineering<br><em>in practice.</em></h1>
+          <p class="intro">I'm David Duarte-Briones, a mechanical engineering student interested in turning technical problems into practical, buildable solutions.</p>
+          <div class="hero-actions">
+            <a class="button button-dark" href="#projects">Explore projects <span>↓</span></a>
+            <a class="text-link" href="#contact">Connect with me ↗</a>
+          </div>
+        </div>
+        <div class="hero-visual">
+          <div class="portrait-frame">
+            <img src="assets/source-p1-img1.jpeg" alt="Cover from David Duarte-Briones' original engineering portfolio">
+          </div>
+          <div class="vertical-note">SELECTED ENGINEERING WORK&nbsp; / &nbsp;01—03</div>
+          <div class="hero-stamp">DD<br><small>ME</small></div>
+        </div>
+      </div>
+      <div class="hero-bottom">
+        <span>A portfolio of engineering projects</span>
+        <span class="mono">AUSTIN, TEXAS · USA</span>
+      </div>
+    </section>
+
+    <section class="intro-band">
+      <div class="section-wrap band-grid">
+        <p class="eyebrow">APPROACH</p>
+        <p class="band-statement">I enjoy the process of understanding a system, testing ideas, and refining a design until it works beyond the screen.</p>
+        <p class="band-note">From simulation and CAD to prototyping and integration, I focus on the decisions that connect engineering analysis to real-world use.</p>
+      </div>
+    </section>
+
+    <section class="projects section-wrap" id="projects">
+      <div class="section-heading">
+        <div><p class="eyebrow">SELECTED WORK / 01—03</p><h2>Projects<span class="period">.</span></h2></div>
+        <p class="section-aside">Three projects exploring thermal performance, product design, and computational modeling.</p>
+      </div>
+
+      <article class="project project-featured" id="heat-sink">
+        <div class="project-index">01 <span>THERMAL ENGINEERING</span></div>
+        <div class="project-heading">
+          <h3>Thermal Optimization of a<br><em>Pin-Fin Heat Sink</em></h3>
+          <p class="project-summary">A steady-state thermal study investigating how heat-sink geometry affects cooling performance under a 50 W heat input.</p>
+        </div>
+        <div class="project-image-grid heat-gallery">
+          <figure class="wide-image"><img src="assets/source-p2-img1.png" alt="Pin-fin heat sink project visual from original portfolio"><figcaption>01 / CAD & thermal study</figcaption></figure>
+          <figure><img src="assets/source-p2-img2.png" alt="Heat sink thermal analysis and experimental results"><figcaption>02 / Simulation results</figcaption></figure>
+        </div>
+        <div class="project-details">
+          <div class="detail-main">
+            <p class="eyebrow">OBJECTIVE & METHOD</p>
+            <p>Designed a pin-fin heat sink and evaluated the effect of pin height, pin count, and pin diameter using Fusion 360 and ANSYS Steady-State Thermal. The initial configuration used a 100 × 100 × 5 mm aluminum 6061-T6 base, 28 pins, and a 50 W heat input.</p>
+            <p>The target thermal resistance was 0.7 °C/W. The final configuration did not reach that target, but the study identified meaningful improvements and a trade-off between temperature reduction and added mass.</p>
+          </div>
+          <div class="spec-list">
+            <div><span>TOOLS</span><strong>Fusion 360 · ANSYS</strong></div>
+            <div><span>ANALYSIS</span><strong>Steady-state thermal FEA</strong></div>
+            <div><span>HEAT INPUT</span><strong>50 W</strong></div>
+            <div><span>MATERIAL</span><strong>Aluminum 6061-T6</strong></div>
+          </div>
+        </div>
+        <div class="metrics">
+          <div class="metric"><strong>5.76 → 1.84</strong><span>°C/W thermal resistance</span></div>
+          <div class="metric"><strong>67.9%</strong><span>reduction in thermal resistance</span></div>
+          <div class="metric"><strong>117.2°C</strong><span>final maximum temperature</span></div>
+        </div>
+        <p class="project-takeaway"><b>Key finding</b> — Increasing heat-sink surface area reduced maximum temperature, but also increased mass. Further work could explore the convection coefficient and heat-source material.</p>
+      </article>
+
+      <article class="project" id="microfluidics">
+        <div class="project-index">02 <span>MECHANICAL DESIGN · INTERNSHIP ABROAD</span></div>
+        <div class="project-heading split-heading">
+          <h3>A Portable Enclosure for a<br><em>Microfluidic Testing System</em></h3>
+          <p class="project-summary">Developed a portable, serviceable enclosure for a microfluidic system used for heavy-metal testing between water sources during an internship in Mataró, Spain.</p>
+        </div>
+        <div class="project-image-grid micro-gallery">
+          <figure><img src="assets/source-p4-img1.png" alt="Microfluidic enclosure CAD and design iterations"><figcaption>01 / Concept development</figcaption></figure>
+          <figure><img src="assets/source-p4-img2.png" alt="Fabricated enclosure prototypes"><figcaption>02 / Additive manufacturing</figcaption></figure>
+          <figure class="wide-image"><img src="assets/source-p5-img1.jpeg" alt="Integrated microfluidic enclosure and electronics"><figcaption>03 / Electromechanical integration</figcaption></figure>
+        </div>
+        <div class="project-details">
+          <div class="detail-main">
+            <p class="eyebrow">DESIGN PROCESS</p>
+            <p>Translated system requirements into two enclosure concepts, then refined the design around portability, internal component clearance, display access, leak protection, and serviceability.</p>
+            <p>Designed an angled display mount, modular vial-rack brackets, load-bearing screen support, and interlocking slide-in panels. Used dual-scale prototypes to verify fit and tolerances before integrating the Raspberry Pi display, control boards, microcontrollers, and wiring.</p>
+          </div>
+          <div class="spec-list">
+            <div><span>ORGANIZATION</span><strong>Graphenica Lab</strong></div>
+            <div><span>LOCATION</span><strong>Mataró, Spain</strong></div>
+            <div><span>TOOLS</span><strong>SolidWorks · 3D printing</strong></div>
+            <div><span>METHODS</span><strong>DFAM · Tolerance analysis</strong></div>
+          </div>
+        </div>
+        <p class="project-takeaway"><b>Engineering impact</b> — Delivered a portable enclosure integrating mechanical structure, additive manufacturing, electronics, and user-interface hardware for field-based microfluidic testing.</p>
+      </article>
+
+      <article class="project" id="cannonball">
+        <div class="project-index">03 <span>COMPUTATIONAL MODELING</span></div>
+        <div class="project-heading split-heading">
+          <h3>Cannonball Game<br><em>Projectile Simulation in MATLAB</em></h3>
+          <p class="project-summary">Built an interactive game around a projectile-motion model, using kinematics and numerical root-finding to predict impact position under changing wind conditions.</p>
+        </div>
+        <div class="project-image-grid matlab-gallery">
+          <figure class="wide-image"><img src="assets/source-p6-img2.png" alt="MATLAB projectile simulation project"><figcaption>01 / Model and implementation</figcaption></figure>
+          <figure><img src="assets/source-p7-img1.png" alt="Cannonball game final visualization"><figcaption>02 / Interactive game</figcaption></figure>
+        </div>
+        <div class="project-details">
+          <div class="detail-main">
+            <p class="eyebrow">MODEL & IMPLEMENTATION</p>
+            <p>Implemented projectile-motion calculations using initial velocity, launch angle, gravity, and a wind-affected velocity vector. Used a numerical root-finding method to solve for the horizontal position where the projectile reaches y = 0, rather than relying on a predetermined flight time.</p>
+            <p>Generated arrays of x- and y-coordinates for trajectory visualization, added randomized wind based on three difficulty levels, and implemented input validation and game logic.</p>
+          </div>
+          <div class="spec-list">
+            <div><span>TOOLS</span><strong>MATLAB</strong></div>
+            <div><span>METHODS</span><strong>Kinematics · Root finding</strong></div>
+            <div><span>FEATURES</span><strong>Wind · Difficulty levels</strong></div>
+            <div><span>TESTING</span><strong>Varying input conditions</strong></div>
+          </div>
+        </div>
+        <div class="metrics matlab-metrics">
+          <div class="metric"><strong>60 ft/s</strong><span>initial velocity (example)</span></div>
+          <div class="metric"><strong>45°</strong><span>launch angle (example)</span></div>
+          <div class="metric"><strong>123 ft</strong><span>predicted impact distance (example)</span></div>
+        </div>
+        <p class="project-takeaway"><b>My contribution</b> — Developed the projectile calculations, root-finding implementation, trajectory arrays, wind and difficulty algorithms, input validation, and simulation testing.</p>
+      </article>
+    </section>
+
+    <section class="about-section" id="about">
+      <div class="section-wrap about-grid">
+        <div><p class="eyebrow">A LITTLE ABOUT ME</p><h2>Curious by<br><em>design.</em></h2></div>
+        <div class="about-copy">
+          <p class="about-lead">I'm David Duarte-Briones, a mechanical engineering student at The University of Texas at Austin.</p>
+          <p>My project work has taken me from thermal simulations and mechanical design to additive manufacturing and MATLAB-based modeling. I enjoy hands-on problem solving, learning new tools, and collaborating across disciplines to bring a design into the physical world.</p>
+          <p>I'm especially interested in mechanical systems, thermal management, advanced manufacturing, and semiconductor technology.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="skills section-wrap" id="skills">
+      <div class="section-heading"><div><p class="eyebrow">TOOLS & METHODS</p><h2>Capabilities<span class="period">.</span></h2></div></div>
+      <div class="skill-grid">
+        <div><span>01</span><h4>Design & CAD</h4><p>SolidWorks · Fusion 360<br>Mechanical design · 3D modeling</p></div>
+        <div><span>02</span><h4>Simulation & Analysis</h4><p>ANSYS · Thermal analysis<br>Finite element analysis</p></div>
+        <div><span>03</span><h4>Manufacturing</h4><p>3D printing · DFAM<br>Prototyping · Tolerance analysis</p></div>
+        <div><span>04</span><h4>Programming</h4><p>MATLAB · Numerical methods<br>Kinematics · Root finding</p></div>
+      </div>
+    </section>
+
+    <section class="contact-section" id="contact">
+      <div class="section-wrap contact-inner">
+        <p class="eyebrow">HAVE A PROJECT OR OPPORTUNITY?</p>
+        <h2>Let's make<br><em>something work.</em></h2>
+        <p>I'm always interested in connecting with engineers, teams, and people working on challenging technical problems.</p>
+        <div class="contact-links">
+          <a class="button button-light" href="mailto:YOUR_EMAIL_HERE">Email me ↗</a>
+          <a href="https://www.linkedin.com/" target="_blank" rel="noreferrer">LinkedIn ↗</a>
+          <a href="David-Duarte-Briones-Resume.pdf" target="_blank" rel="noreferrer">Resume ↗</a>
+        </div>
+        <div class="footer-line"><span>DAVID DUARTE-BRIONES</span><span>ENGINEERING PORTFOLIO · 2024—2026</span><a href="#top">BACK TO TOP ↑</a></div>
+      </div>
+    </section>
+  </main>
+  <script>
+    const observer = new IntersectionObserver(entries => {
+      entries.forEach(entry => {
+        if (entry.isIntersecting) {
+          entry.target.classList.add('visible');
+          observer.unobserve(entry.target);
+        }
+      });
+    }, { threshold: 0.12 });
+    document.querySelectorAll('.project, .about-grid, .skill-grid > div').forEach(el => observer.observe(el));
+  </script>
+</body>
+</html>
